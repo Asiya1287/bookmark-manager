@@ -29,7 +29,7 @@ export default async function Home() {
 
         {/* Hero Description */}
         <p className="text-lg md:text-xl text-slate-500 max-w-2xl mx-auto mb-12 animate-fade-in-up animation-delay-200 leading-relaxed">
-          The next-generation bookmark manager. AI-powered tagging, beautiful previews, and a workspace that feels like magic.
+          LinkVault is a sleek, lightning-fast bookmark manager that transforms the way you save and organize links.
         </p>
 
         {/* Call to Actions */}
